@@ -1,0 +1,16 @@
+[project]
+name = "udemy-algorithms"
+version = "0.1.0"
+description = "Add your description here"
+authors = [
+    { name = "Andhar7", email = "boxingprofi@web.de" }
+]
+requires-python = ">=3.12"
+dependencies = []
+
+[project.scripts]
+udemy-algorithms = "udemy_algorithms:main"
+
+[build-system]
+requires = ["uv_build>=0.12.23,<0.13.0"]
+build-backend = "uv_build"
